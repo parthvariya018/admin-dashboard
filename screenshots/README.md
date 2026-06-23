@@ -14,18 +14,17 @@ Place your screenshot files here.
 
 ## File naming
 
-| File | Page | Viewport |
-|---|---|---|
-| `login-light.png` | Login page | Light mode |
-| `login-dark.png` | Login page | Dark mode |
-| `dashboard.png` | Dashboard home | 1440px |
-| `users.png` | User Management | 1440px |
-| `products.png` | Product Management | 1440px |
-| `analytics.png` | Analytics | 1440px |
-| `settings.png` | Settings | 1440px |
-| `profile.png` | Profile | 1440px |
-| `mobile-375.png` | Dashboard | 375px (iPhone) |
-| `sidebar-collapsed.png` | Dashboard | Collapsed sidebar |
+| File              | Page               | Viewport       |
+| ----------------- | ------------------ | -------------- |
+| `login-light.png` | Login page         | Light mode     |
+| `login-dark.png`  | Login page         | Dark mode      |
+| `dashboard.png`   | Dashboard home     | 1440px         |
+| `users.png`       | User Management    | 1440px         |
+| `products.png`    | Product Management | 1440px         |
+| `analytics.png`   | Analytics          | 1440px         |
+| `settings.png`    | Settings           | 1440px         |
+| `profile.png`     | Profile            | 1440px         |
+| `mobile-375.png`  | Dashboard          | 375px (iPhone) |
 
 ## Mobile screenshot
 
