@@ -1,0 +1,56 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{js,jsx}'],
+  darkMode: 'class',
+  theme: {
+    extend: {
+      fontFamily: {
+        sans: ['Inter', 'system-ui', 'sans-serif'],
+      },
+      colors: {
+        primary: {
+          50: '#eef2ff',
+          100: '#e0e7ff',
+          200: '#c7d2fe',
+          300: '#a5b4fc',
+          400: '#818cf8',
+          500: '#6366f1',
+          600: '#4f46e5',
+          700: '#4338ca',
+          800: '#3730a3',
+          900: '#312e81',
+        },
+      },
+      animation: {
+        'fade-in':      'fadeIn 0.4s ease-out both',
+        'slide-in':     'slideIn 0.4s ease-out both',
+        'slide-up':     'slideUp 0.4s ease-out both',
+        'slide-down':   'slideDown 0.4s ease-out both',
+        'scale-in':     'scaleIn 0.3s ease-out both',
+        'bounce-in':    'bounceIn 0.5s cubic-bezier(0.34,1.56,0.64,1) both',
+        'shimmer':      'shimmer 1.8s infinite linear',
+        'pulse-soft':   'pulseSoft 2.5s ease-in-out infinite',
+        'float':        'float 3s ease-in-out infinite',
+        'spin-slow':    'spin 3s linear infinite',
+        'progress':     'progress 1s ease-out both',
+        'stagger-1':    'slideUp 0.4s 0.05s ease-out both',
+        'stagger-2':    'slideUp 0.4s 0.10s ease-out both',
+        'stagger-3':    'slideUp 0.4s 0.15s ease-out both',
+        'stagger-4':    'slideUp 0.4s 0.20s ease-out both',
+      },
+      keyframes: {
+        fadeIn:    { '0%': { opacity: '0' }, '100%': { opacity: '1' } },
+        slideIn:   { '0%': { transform: 'translateX(-24px)', opacity: '0' }, '100%': { transform: 'translateX(0)', opacity: '1' } },
+        slideUp:   { '0%': { transform: 'translateY(24px)', opacity: '0' }, '100%': { transform: 'translateY(0)', opacity: '1' } },
+        slideDown: { '0%': { transform: 'translateY(-24px)', opacity: '0' }, '100%': { transform: 'translateY(0)', opacity: '1' } },
+        scaleIn:   { '0%': { transform: 'scale(0.92)', opacity: '0' }, '100%': { transform: 'scale(1)', opacity: '1' } },
+        bounceIn:  { '0%': { transform: 'scale(0.6)', opacity: '0' }, '100%': { transform: 'scale(1)', opacity: '1' } },
+        shimmer:   { '0%': { backgroundPosition: '-400px 0' }, '100%': { backgroundPosition: '400px 0' } },
+        pulseSoft: { '0%,100%': { opacity: '1' }, '50%': { opacity: '0.5' } },
+        float:     { '0%,100%': { transform: 'translateY(0)' }, '50%': { transform: 'translateY(-6px)' } },
+        progress:  { '0%': { width: '0%' }, '100%': { width: 'var(--progress-width)' } },
+      },
+    },
+  },
+  plugins: [],
+}
